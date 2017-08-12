@@ -41,7 +41,26 @@ print '\n'.join(sys.path)
 ```
 
 # Usage
-Writing...
+
+## Basic Principles
+
+The purpose of Maybrain is to allow easy visualisation of brain connectome and related data and perform various analyses.
+
+The code is built around two principal classes, **brainObj** and **plotObj**. The first contains all the information about the brain and numerous functions to change, measure and highlight those. At its heart is a _Networkx_ object, brainObj.G, via which all _Networkx_ functions are available. Some have also been incorporated directly into our code for convenience. The **plotObj** class is a wrapper to enable easy plotting using Mayavi2. It can plot several brain objects and subsets of them (highlights) simultaneously and change basic plot properties. Plots are shown in the mayavi GUI for easy access to a whole range of other Mayavi functions.
+
+## Data Input
+
+Several types of data can be input. The basic connectome is made up of two files: a coordinate file and an adjacency matrix. In fact only the second of these is strictly required.
+
+The coordinate file defines the position of each node. It is a text file where each line has four entries: the node index, x, y and z coordinates. e.g.
+
+```
+1 0.0 3.1 4.4
+2 5.3 7.6 8.4
+3 3.2 4.4 3.1
+```
+
+The adjacency matrix defines the strength of connection between each pair of nodes. For n nodes it is an n × n text matrix. Nodes in maybrain are labelled 1,2,... and the order of the rows and columns in the adjacency matrix is assumed to correspond to this. Entering an adjacency matrix with the wrong dimensions will lead to certain doom.
 
 # Contributing
 
