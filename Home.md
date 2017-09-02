@@ -23,7 +23,7 @@ The following is required for plotting functions:
 
 The following provides some extra functionality for input of certain data types:
 * [NiBabel](http://nipy.org/nibabel/) 1.3.0
-* [Infomap multilevel clustering anslysis](https://github.com/mapequation/infomap) 
+* [Infomap multilevel clustering analysis](https://github.com/mapequation/infomap) 
 
 Software versions higher than those given may also work. If you are not familiar with Python it is recommended that you install a pre-packaged version that will include most of the above, for example [Python(x,y)](http://python-xy.github.io/) or [Enthought Canopy](https://www.enthought.com/downloads/). Installation for each package can be found on the individual websites.
 
