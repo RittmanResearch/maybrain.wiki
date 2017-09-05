@@ -1,6 +1,7 @@
 # Simple usage of maybrain using the command line
 ## Importing maybrain
-The main functions of maybrain are contained in the brainObj.
+The main functions of maybrain are contained in the brainObj module.
+
     from maybrain import brainObjs as mbt
 
 ## Importing an adjacency matrix
@@ -49,7 +50,12 @@ Ideally these values would be in MNI space (this makes it easier to import backg
 ## Measuring graph metrics
 Maybrain is based on the networkx package (more details [here](https://networkx.github.io/)) which provides a wide range of network measures. These can be accessed as part of the brainObjs module, where networkx is imported as nx. For example:
 
-    mbt.nx.degree(a.G)
+    degs = mbt.nx.degree(a.G) # node degree
+
+Results can be written to a file using the extra functions module.
+
+    from maybrain import extraFns
+    extras.writeResults(degs, "degree")
 
 Alternatively, maybrain can be used with the pythonic version of the [brain connectivity toolbox](https://sites.google.com/site/bctnet/) which can be found [here](https://github.com/aestrivex/bctpy). For this, the graph needs its adjacency matrix to be saved in a specific format:
 
@@ -59,3 +65,10 @@ Functions can then be called on the resulting matrix:
 
     import bct
     ci = bct.modularity_louvain_und(a.bctmat) # calculate the Louvain modularity
+
+To write these results to a file, they must first be assigned to their respective nodes.
+
+    ciOut = a.assignbctResult(ci[0]) # in this case the modularity results come in two arrays, of which we need only the first
+    extras.writeResults(ciOut, "ci")
+
+ 
