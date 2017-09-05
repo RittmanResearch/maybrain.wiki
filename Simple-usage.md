@@ -1,0 +1,49 @@
+# Simple usage of maybrain using the command line
+## Importing maybrain
+The main functions of maybrain are contained in the brainObj.
+    from maybrain import brainObjs as mbt
+
+## Importing an adjacency matrix
+Firstly, create a brain object
+    a = mbt.brainObj
+
+This creates a brain object, where a graph is stored as
+
+    a.G
+
+Then import the adjacency matrix.
+
+    a.importAdjFile("Adjacency file")
+
+## Thresholding
+There are a few ways to apply a threshold, either using an absolute threshold across the whole graph to preserve a specified number of edges or percentage of total possible edges; or to apply a local thresholding that begins with the minimum spanning tree and adds successive n-nearest neighbour graphs. The advantage of local thresholding is that the graph will always be fully connected, which is necessary to collect some graph measures.
+
+### Absolute thresholding
+Apply an absolute threshold applied equally to all edges.
+
+    a.applyThreshold(totalEdges = 1000) # retain the most strongly connected 1000 edges
+    a.applyThreshold(edgePC = 5) # retain the 5% most connected edges as a percentage of the total possible number of edges
+    a.applyThreshold(tVal = 0.3) # retain edges with a weight greater than 0.3
+
+### Local thresholding
+Apply a local threshold beginning with the minimum spanning tree to ensure a fully connected graph.
+
+    a.localThresholding(totalEdges = 1000) # retain the most strongly connected 1000 edges based on a local threshold
+    a.localThresholding(edgePC = 5) # retain 5% of the total possible number of edges based on a local threshold
+
+## Importing 3D spatial information
+Provide maybrain with a file that has 4 tab-separated columns:
+
+* column 1 is the list of anatomical labels for each node in the same order as the imported adjacency matrix
+* columns 2,3,4 are the x,y,z values for the centre of each node respectively
+
+Ideally these values would be in MNI space (this makes it easier to import background images for plotting and for some other functions), but this is not absolutely necessary.
+
+    a.importSpatialInfo("xyz filename.csv")
+
+## Measuring graph metrics
+Maybrain is based on the networkx package (more details [here](https://networkx.github.io/)) which provides a wide range of network measures. These can be accessed as part of the brainObjs module, where networkx is imported as nx. For example:
+
+    mbt.nx.degree(a.G)
+
+Alternatively, maybrain can be used with the pythonic version of the [brain connectivity toolbox](https://sites.google.com/site/bctnet/) which can be found [here](https://github.com/aestrivex/bctpy).
