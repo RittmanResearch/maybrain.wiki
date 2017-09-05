@@ -31,6 +31,11 @@ Apply a local threshold beginning with the minimum spanning tree to ensure a ful
     a.localThresholding(totalEdges = 1000) # retain the most strongly connected 1000 edges based on a local threshold
     a.localThresholding(edgePC = 5) # retain 5% of the total possible number of edges based on a local threshold
 
+## Binary graphs
+If necessary the graph can be binarised so that weights are removed.
+
+    a.binarise()
+
 ## Importing 3D spatial information
 Provide maybrain with a file that has 4 tab-separated columns:
 
@@ -46,4 +51,11 @@ Maybrain is based on the networkx package (more details [here](https://networkx.
 
     mbt.nx.degree(a.G)
 
-Alternatively, maybrain can be used with the pythonic version of the [brain connectivity toolbox](https://sites.google.com/site/bctnet/) which can be found [here](https://github.com/aestrivex/bctpy).
+Alternatively, maybrain can be used with the pythonic version of the [brain connectivity toolbox](https://sites.google.com/site/bctnet/) which can be found [here](https://github.com/aestrivex/bctpy). For this, the graph needs its adjacency matrix to be saved in a specific format:
+
+    a.makebctmat()
+
+Functions can then be called on the resulting matrix:
+
+    import bct
+    ci = bct.modularity_louvain_und(a.bctmat) # calculate the Louvain modularity
