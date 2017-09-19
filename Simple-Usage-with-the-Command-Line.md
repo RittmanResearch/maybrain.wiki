@@ -28,7 +28,7 @@ from maybrain import brainObjs as mbt
 # Importing an adjacency matrix
 Firstly, create a brain object
 ```python
-a = mbt.brainObj
+a = mbt.brainObj()
 ```
 
 This creates a brain object, where a graph is stored as
