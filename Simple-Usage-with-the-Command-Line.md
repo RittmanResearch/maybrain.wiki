@@ -31,16 +31,12 @@ Firstly, create a brain object
 a = mbt.brainObj()
 ```
 
-This creates a brain object, where a graph is stored as
+This creates a brain object, where a graph is stored as `a.G`. 
+
+Then import the adjacency matrix (note that we are using [this file](https://github.com/rittman/imageAnalysis/blob/master/mean_500.txt), thus we need to add information about the delimiter).
 
 ```python
-a.G
-```
-
-Then import the adjacency matrix.
-
-```python
-a.importAdjFile("Adjacency file")
+a.importAdjFile("mean_500.txt", delimiter=",")
 ```
 
 # Thresholding
@@ -75,10 +71,10 @@ Provide maybrain with a file that has 4 tab-separated columns:
 * column 1 is the list of anatomical labels for each node in the same order as the imported adjacency matrix
 * columns 2,3,4 are the x,y,z values for the centre of each node respectively
 
-Ideally these values would be in MNI space (this makes it easier to import background images for plotting and for some other functions), but this is not absolutely necessary.
+Ideally these values would be in MNI space (this makes it easier to import background images for plotting and for some other functions), but this is not absolutely necessary. You can use [this file](https://github.com/rittman/imageAnalysis/blob/master/parcel_500_xyz.txt)
 
 ```python
-a.importSpatialInfo("xyz filename.csv")
+a.importSpatialInfo("parcel_500_xyz.txt")
 ```
 
 # Measuring graph metrics
