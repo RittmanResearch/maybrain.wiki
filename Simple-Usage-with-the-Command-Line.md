@@ -1,12 +1,10 @@
-# Simple Usage with the Command Line
-
-## Basic Principles
+# Basic Principles
 
 The purpose of Maybrain is to allow easy visualisation of brain connectome and related data and perform various analyses.
 
 The code is built around two principal classes, **brainObj** and **plotObj**. The first contains all the information about the brain and numerous functions to change, measure and highlight those. At its heart is a _Networkx_ object, brainObj.G, via which all _Networkx_ functions are available. Some have also been incorporated directly into our code for convenience. The **plotObj** class is a wrapper to enable easy plotting using Mayavi2. It can plot several brain objects and subsets of them (highlights) simultaneously and change basic plot properties. Plots are shown in the mayavi GUI for easy access to a whole range of other Mayavi functions.
 
-## Data Input
+# Data Input
 
 Several types of data can be input. The basic connectome is made up of two files: a coordinate file and an adjacency matrix. In fact only the second of these is strictly required.
 
@@ -20,14 +18,14 @@ The coordinate file defines the position of each node. It is a text file where e
 
 The adjacency matrix defines the strength of connection between each pair of nodes. For n nodes it is an n × n text matrix. Nodes in maybrain are labelled 1,2,... and the order of the rows and columns in the adjacency matrix is assumed to correspond to this. Entering an adjacency matrix with the wrong dimensions will lead to certain doom.
 
-## Importing maybrain
+# Importing maybrain
 The main functions of maybrain are contained in the brainObj module.
 
 ```python
 from maybrain import brainObjs as mbt
 ```
 
-## Importing an adjacency matrix
+# Importing an adjacency matrix
 Firstly, create a brain object
 ```python
 a = mbt.brainObj
@@ -45,10 +43,10 @@ Then import the adjacency matrix.
 a.importAdjFile("Adjacency file")
 ```
 
-## Thresholding
+# Thresholding
 There are a few ways to apply a threshold, either using an absolute threshold across the whole graph to preserve a specified number of edges or percentage of total possible edges; or to apply a local thresholding that begins with the minimum spanning tree and adds successive n-nearest neighbour graphs. The advantage of local thresholding is that the graph will always be fully connected, which is necessary to collect some graph measures.
 
-### Absolute thresholding
+## Absolute thresholding
 Apply an absolute threshold applied equally to all edges.
 ```python
     a.applyThreshold(totalEdges = 1000) # retain the most strongly connected 1000 edges
@@ -56,7 +54,7 @@ Apply an absolute threshold applied equally to all edges.
     a.applyThreshold(tVal = 0.3) # retain edges with a weight greater than 0.3
 ```
 
-### Local thresholding
+## Local thresholding
 Apply a local threshold beginning with the minimum spanning tree to ensure a fully connected graph.
 
 ```python
@@ -64,14 +62,14 @@ a.localThresholding(totalEdges = 1000) # retain the most strongly connected 1000
 a.localThresholding(edgePC = 5) # retain 5% of the total possible number of edges based on a local threshold
 ```
 
-## Binary graphs
+# Binary graphs
 If necessary the graph can be binarised so that weights are removed.
 
 ```python
 a.binarise()
 ```
 
-## Importing 3D spatial information
+# Importing 3D spatial information
 Provide maybrain with a file that has 4 tab-separated columns:
 
 * column 1 is the list of anatomical labels for each node in the same order as the imported adjacency matrix
@@ -83,7 +81,7 @@ Ideally these values would be in MNI space (this makes it easier to import backg
 a.importSpatialInfo("xyz filename.csv")
 ```
 
-## Measuring graph metrics
+# Measuring graph metrics
 Maybrain is based on the networkx package (more details [here](https://networkx.github.io/)) which provides a wide range of network measures. These can be accessed as part of the brainObjs module, where networkx is imported as nx. For example:
 
 ```python
