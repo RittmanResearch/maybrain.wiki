@@ -63,6 +63,8 @@ The authors are happy for developers to extend, customise, improve or simply to 
 
 # Published papers
 * [Rittman, T., et al. (2016). Regional expression of the MAPT gene is associated with loss of hubs in brain networks and cognitive impairment in Parkinson disease and progressive supranuclear palsy. Neurobiology of Aging, 48, 153–160](https://doi.org/10.1016/j.neurobiolaging.2016.09.001)
+* [Vértes, Petra E., et al. (2016). Gene transcription profiles associated with inter-modular hubs and connection distance in human functional magnetic resonance imaging networks. Phil. Trans. R. Soc. B, 371(1705), 20150362.](https://doi.org/10.1098/rstb.2015.0362)
+
 
 # License
 
