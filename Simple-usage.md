@@ -2,40 +2,53 @@
 ## Importing maybrain
 The main functions of maybrain are contained in the brainObj module.
 
-    from maybrain import brainObjs as mbt
+```python
+from maybrain import brainObjs as mbt
+```
 
 ## Importing an adjacency matrix
 Firstly, create a brain object
-    a = mbt.brainObj
+```python
+a = mbt.brainObj
+```
 
 This creates a brain object, where a graph is stored as
 
-    a.G
+```python
+a.G
+```
 
 Then import the adjacency matrix.
 
-    a.importAdjFile("Adjacency file")
+```python
+a.importAdjFile("Adjacency file")
+```
 
 ## Thresholding
 There are a few ways to apply a threshold, either using an absolute threshold across the whole graph to preserve a specified number of edges or percentage of total possible edges; or to apply a local thresholding that begins with the minimum spanning tree and adds successive n-nearest neighbour graphs. The advantage of local thresholding is that the graph will always be fully connected, which is necessary to collect some graph measures.
 
 ### Absolute thresholding
 Apply an absolute threshold applied equally to all edges.
-
+```python
     a.applyThreshold(totalEdges = 1000) # retain the most strongly connected 1000 edges
     a.applyThreshold(edgePC = 5) # retain the 5% most connected edges as a percentage of the total possible number of edges
     a.applyThreshold(tVal = 0.3) # retain edges with a weight greater than 0.3
+```
 
 ### Local thresholding
 Apply a local threshold beginning with the minimum spanning tree to ensure a fully connected graph.
 
-    a.localThresholding(totalEdges = 1000) # retain the most strongly connected 1000 edges based on a local threshold
-    a.localThresholding(edgePC = 5) # retain 5% of the total possible number of edges based on a local threshold
+```python
+a.localThresholding(totalEdges = 1000) # retain the most strongly connected 1000 edges based on a local threshold
+a.localThresholding(edgePC = 5) # retain 5% of the total possible number of edges based on a local threshold
+```
 
 ## Binary graphs
 If necessary the graph can be binarised so that weights are removed.
 
-    a.binarise()
+```python
+a.binarise()
+```
 
 ## Importing 3D spatial information
 Provide maybrain with a file that has 4 tab-separated columns:
@@ -45,30 +58,42 @@ Provide maybrain with a file that has 4 tab-separated columns:
 
 Ideally these values would be in MNI space (this makes it easier to import background images for plotting and for some other functions), but this is not absolutely necessary.
 
-    a.importSpatialInfo("xyz filename.csv")
+```python
+a.importSpatialInfo("xyz filename.csv")
+```
 
 ## Measuring graph metrics
 Maybrain is based on the networkx package (more details [here](https://networkx.github.io/)) which provides a wide range of network measures. These can be accessed as part of the brainObjs module, where networkx is imported as nx. For example:
 
-    degs = mbt.nx.degree(a.G) # node degree
+```python
+degs = mbt.nx.degree(a.G) # node degree
+```
 
 Results can be written to a file using the extra functions module.
 
-    from maybrain import extraFns
-    extras.writeResults(degs, "degree")
+```python
+from maybrain import extraFns
+extras.writeResults(degs, "degree")
+```
 
 Alternatively, maybrain can be used with the pythonic version of the [brain connectivity toolbox](https://sites.google.com/site/bctnet/) which can be found [here](https://github.com/aestrivex/bctpy). For this, the graph needs its adjacency matrix to be saved in a specific format:
 
-    a.makebctmat()
+```python
+a.makebctmat()
+```
 
 Functions can then be called on the resulting matrix:
 
-    import bct
-    ci = bct.modularity_louvain_und(a.bctmat) # calculate the Louvain modularity
+```python
+import bct
+ci = bct.modularity_louvain_und(a.bctmat) # calculate the Louvain modularity
+```
 
 To write these results to a file, they must first be assigned to their respective nodes.
 
-    ciOut = a.assignbctResult(ci[0]) # in this case the modularity results come in two arrays, of which we need only the first
-    extras.writeResults(ciOut, "ci")
+```python
+ciOut = a.assignbctResult(ci[0]) # in this case the modularity results come in two arrays, of which we need only the first
+extras.writeResults(ciOut, "ci")
+```
 
  
