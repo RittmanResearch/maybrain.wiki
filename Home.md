@@ -44,7 +44,7 @@ print '\n'.join(sys.path)
 # Documentation
 
 We have the following pages for learning to use Maybrain:
-* [[Simple Usage | Simple-usage]]
+* [[Simple Usage with the Command Line | Simple-Usage-with-the-Command-Line]]
 * [[Troubleshooting | Troubleshooting]]
 
 
