@@ -39,15 +39,23 @@ Then import the adjacency matrix (note that we are using [this file](https://git
 a.importAdjFile("mean_500.txt", delimiter=",")
 ```
 
+This command imports the adjacency matrix to form the nodes of your graph, but does not create any edges (connections). If you wish to create a fully connected graph with all the available values in the adjacency matrix, then run:
+
+```python
+a.applyThreshold()
+```
+
+For options to threshold the adjacency matrix to create more sparse graphs, see below.
+
 # Thresholding
 There are a few ways to apply a threshold, either using an absolute threshold across the whole graph to preserve a specified number of edges or percentage of total possible edges; or to apply a local thresholding that begins with the minimum spanning tree and adds successive n-nearest neighbour graphs. The advantage of local thresholding is that the graph will always be fully connected, which is necessary to collect some graph measures.
 
 ## Absolute thresholding
 Apply an absolute threshold applied equally to all edges.
 ```python
-    a.applyThreshold(totalEdges = 1000) # retain the most strongly connected 1000 edges
-    a.applyThreshold(edgePC = 5) # retain the 5% most connected edges as a percentage of the total possible number of edges
-    a.applyThreshold(tVal = 0.3) # retain edges with a weight greater than 0.3
+a.applyThreshold(totalEdges = 1000) # retain the most strongly connected 1000 edges
+a.applyThreshold(edgePC = 5) # retain the 5% most connected edges as a percentage of the total possible number of edges
+a.applyThreshold(tVal = 0.3) # retain edges with a weight greater than 0.3
 ```
 
 ## Local thresholding
