@@ -16,7 +16,7 @@ $ conda install -c conda-forge nibabel
 
 Note that mayavi and nibabel is not officially available in Anaconda, so it is necessary another channel/source (`conda-forge` and `menpo`)
 
-Due to some compatibility issues with mayavi, you will need to downgrade pyqt bu running the following command:
+Due to some compatibility issues with mayavi, you will need to downgrade pyqt by running the following command:
 
 ```bash
 $ conda install pyqt=4
