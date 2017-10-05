@@ -21,3 +21,8 @@ Due to some compatibility issues with mayavi, you will need to downgrade pyqt by
 ```bash
 $ conda install pyqt=4
 ```
+
+After all these steps, and still with `maybrain3.5` activated, you can install maybrain:
+```bash
+$ python setup.py install
+```
