@@ -9,9 +9,9 @@ $ source activate maybrain3.5
 After this, you will be able to install mayavi (you also need to install networkx and nibabel then):
 
 ```bash
-$ conda install -c menpo mayavi
-$ conda install networkx
-$ conda install -c conda-forge nibabel
+(maybrain3.5) $ conda install -c menpo mayavi
+(maybrain3.5) $ conda install networkx
+(maybrain3.5) $ conda install -c conda-forge nibabel
 ```
 
 Note that mayavi and nibabel is not officially available in Anaconda, so it is necessary another channel/source (`conda-forge` and `menpo`)
@@ -19,10 +19,10 @@ Note that mayavi and nibabel is not officially available in Anaconda, so it is n
 Due to some compatibility issues with mayavi, you will need to downgrade pyqt by running the following command:
 
 ```bash
-$ conda install pyqt=4
+(maybrain3.5) $ conda install pyqt=4
 ```
 
 After all these steps, and still with `maybrain3.5` activated, you can install maybrain:
 ```bash
-$ python setup.py install
+(maybrain3.5) $ python setup.py install
 ```
