@@ -38,7 +38,7 @@ If you are not sure where this folder is located, you can open a Python terminal
 
 ```python
 import sys
-print '\n'.join(sys.path)
+print('\n'.join(sys.path))
 ```
 
 # Documentation
@@ -46,6 +46,7 @@ print '\n'.join(sys.path)
 We have the following pages for learning to use Maybrain:
 * [[Simple Usage with the Command Line | Simple-Usage-with-the-Command-Line]]
 * [[Troubleshooting | Troubleshooting]]
+* [[Tests Coverage | Tests-Coverage]]
 
 
 # Contributing
