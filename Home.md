@@ -11,26 +11,24 @@ Maybrain is a module written in Python for visualising brain connectivity data. 
 * [Published papers](#published-papers)		
 * [License](#license)		
 
-# Dependencies
 
-To run Maybrain you will need a Python 2.7 installtion and several other packages on which parts of the code depend. The following are required for analysis:
+## Dependencies
 
-* [Numpy](http://www.numpy.org/) 1.8.1
-* [NetworkX](http://networkx.github.io/) 1.8.1
+To run Maybrain you will need a Python 3.5 installtion and several other packages on which parts of the code depend. The following are required for analysis:
+
+* [Numpy](http://www.numpy.org/) 1.13.1
+* [NetworkX](http://networkx.github.io/) 1.11
 
 The following is required for plotting functions:
-* [Mayavi](http://docs.enthought.com/mayavi/mayavi/) 4.4.2
+* [Mayavi](http://docs.enthought.com/mayavi/mayavi/) 4.5.0
 
 The following provides some extra functionality for input of certain data types:
-* [NiBabel](http://nipy.org/nibabel/) 1.3.0
-* [Infomap multilevel clustering analysis](https://github.com/mapequation/infomap) 
+* [NiBabel](http://nipy.org/nibabel/) 2.1.0
 
-Software versions higher than those given may also work. If you are not familiar with Python, or you don't want to manually install and deal with each package separately, it is recommended that you install a pre-packaged version that will include most of the above, for example [Anaconda](https://www.anaconda.com) or [Enthought Canopy](https://www.enthought.com/downloads/). Installation for each package can be found on the individual websites.
-
-We currently have no idea how it will behave with Python 3.x, but will have to make the switch at some point.
+Software versions higher than those given may also work. If you are not familiar with Python, or you don't want to manually install and deal with each package separately, it is recommended that you install a pre-packaged version that will include most of the above, for example [Anaconda](https://www.anaconda.com). Installation for each package can be found on the individual websites, but if you want to use [Anaconda](https://www.anaconda.com) you will find instructions in our [documentation page](https://github.com/RittmanResearch/maybrain/wiki).
 
 
-# Installation
+## Installation
 
 To install, simply copy the files that are inside the `maybrain` folder into the **site-packages** folder of your Python installation.
 
@@ -39,6 +37,11 @@ If you are not sure where this folder is located, you can open a Python terminal
 ```python
 import sys
 print('\n'.join(sys.path))
+```
+
+Another possibility is to run our `setup.py` script:
+```bash
+$ python setup.py install
 ```
 
 # Documentation
