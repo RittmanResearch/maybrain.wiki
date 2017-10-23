@@ -9,9 +9,9 @@ $ source activate maybrain3.5
 After this, you will be able to install mayavi (you also need to install networkx and nibabel then):
 
 ```bash
-(maybrain3.5) $ conda install -c menpo mayavi
-(maybrain3.5) $ conda install networkx
-(maybrain3.5) $ conda install -c conda-forge nibabel
+(maybrain3.5) $ conda install -c menpo mayavi=4.5.0
+(maybrain3.5) $ conda install networkx=1.11
+(maybrain3.5) $ conda install -c conda-forge nibabel=2.1.0
 ```
 
 Note that mayavi and nibabel is not officially available in Anaconda, so it is necessary another channel/source (`conda-forge` and `menpo`)
