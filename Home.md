@@ -30,6 +30,8 @@ Software versions higher than those given may also work. If you are not familiar
 
 ## Installation
 
+### General process
+
 To install, simply copy the files that are inside the `maybrain` folder into the **site-packages** folder of your Python installation.
 
 If you are not sure where this folder is located, you can open a Python terminal and run the following code to find where Python searches for installed packages:
@@ -42,6 +44,35 @@ print('\n'.join(sys.path))
 Another possibility is to run our `setup.py` script:
 ```bash
 $ python setup.py install
+```
+### Using Anaconda/Miniconda
+
+Anaconda doesn't officially support Mayavi with Python 3, i.e. you cannot just use `conda install mayavi`. So you need to create another environment:
+
+```bash
+$ conda create --name maybrain3.5 python=3.5
+$ source activate maybrain3.5
+```
+
+After this, you will be able to install mayavi (you also can install networkx and nibabel then):
+
+```bash
+(maybrain3.5) $ conda install -c menpo mayavi=4.5.0
+(maybrain3.5) $ conda install networkx=1.11
+(maybrain3.5) $ conda install -c conda-forge nibabel=2.1.0
+```
+
+Note that mayavi and nibabel are not officially available in Anaconda, so it is necessary another channel/source (`conda-forge` and `menpo`)
+
+Due to some compatibility issues with mayavi, you will need to downgrade pyqt by running the following command:
+
+```bash
+(maybrain3.5) $ conda install pyqt=4
+```
+
+After all these steps, and still with `maybrain3.5` activated, you can install maybrain:
+```bash
+(maybrain3.5) $ python setup.py install
 ```
 
 # Documentation
