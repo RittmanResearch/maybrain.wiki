@@ -25,7 +25,7 @@ The following is required for plotting functions:
 The following provides some extra functionality for input of certain data types:
 * [NiBabel](http://nipy.org/nibabel/) 2.1.0
 
-Software versions higher than those given may also work. If you are not familiar with Python, or you don't want to manually install and deal with each package separately, it is recommended that you install a pre-packaged version that will include most of the above, for example [Anaconda](https://www.anaconda.com). Installation for each package can be found on the individual websites, but if you want to use [Anaconda](https://www.anaconda.com) you will find instructions in our [documentation page](https://github.com/RittmanResearch/maybrain/wiki).
+Software versions higher than those given may also work. If you are not familiar with Python, or you don't want to manually install and deal with each package separately, it is recommended that you install a pre-packaged version that will include most of the above, for example [Anaconda](https://www.anaconda.com). Installation for each package can be found on the individual websites, but if you want to use [Anaconda](https://www.anaconda.com) you will find instructions in the next section.
 
 
 ## Installation
@@ -77,10 +77,7 @@ After all these steps, and still with `maybrain3.5` activated, you can install m
 
 # Documentation
 
-We have the following pages for learning to use Maybrain:
-* [[Simple Usage with the Command Line | Simple-Usage-with-the-Command-Line]]
-* [[Troubleshooting | Troubleshooting]]
-* [[Tests Coverage | Tests-Coverage]]
+Besides this wiki page itself, we have a [directory](https://github.com/RittmanResearch/maybrain/tree/master/docs) with jupyter notebooks for you to try for yourself while learning to use Maybrain.
 
 
 # Contributing
@@ -96,7 +93,7 @@ The authors are happy for developers to extend, customise, improve or simply to 
 6. Enjoy a refreshing beverage and wait
 
 
-# Published papers
+# Published Papers
 * [Rittman, T., et al. (2016). **Regional expression of the MAPT gene is associated with loss of hubs in brain networks and cognitive impairment in Parkinson disease and progressive supranuclear palsy**](https://doi.org/10.1016/j.neurobiolaging.2016.09.001)
 * [Vértes, Petra E., et al. (2016). **Gene transcription profiles associated with inter-modular hubs and connection distance in human functional magnetic resonance imaging networks**](https://doi.org/10.1098/rstb.2015.0362)
 
