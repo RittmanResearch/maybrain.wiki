@@ -24,6 +24,7 @@ The following is required for plotting functions:
 
 The following provides some extra functionality for input of certain data types:
 * [NiBabel](http://nipy.org/nibabel/) 2.1.0
+* [Matplotlib](http://matplotlib.org/) 1.5
 
 Software versions higher than those given may also work. If you are not familiar with Python, or you don't want to manually install and deal with each package separately, it is recommended that you install a pre-packaged version that will include most of the above, for example [Anaconda](https://www.anaconda.com). Installation for each package can be found on the individual websites, but if you want to use [Anaconda](https://www.anaconda.com) you will find instructions in the next section.
 
@@ -54,12 +55,13 @@ $ conda create --name maybrain3.5 python=3.5
 $ source activate maybrain3.5
 ```
 
-After this, you will be able to install mayavi (you also can install networkx and nibabel then):
+After this, you will be able to install mayavi (you also can install networkx, nibabel and matplotlib then):
 
 ```bash
 (maybrain3.5) $ conda install -c menpo mayavi=4.5.0
 (maybrain3.5) $ conda install networkx=1.11
 (maybrain3.5) $ conda install -c conda-forge nibabel=2.1.0
+(maybrain3.5) $ conda install matplotlib=2.1
 ```
 
 Note that mayavi and nibabel are not officially available in Anaconda, so it is necessary another channel/source (`conda-forge` and `menpo`)
