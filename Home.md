@@ -1,6 +1,6 @@
 # Maybrain
 
-Maybrain is a module written in Python for visualising brain connectivity data. Its purpose is to allow easy visualisation of brain connectome and related data, and perform various analyses.
+Maybrain is a module written in Python for analysing and visualising brain connectome and related data.
 
 # Table of Contents		
 	
