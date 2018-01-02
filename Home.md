@@ -32,20 +32,11 @@ Software versions higher than those given may also work. If you are not familiar
 ## Installation
 
 ### General process
-
-To install, simply copy the files that are inside the `maybrain` folder into the **site-packages** folder of your Python installation.
-
-If you are not sure where this folder is located, you can open a Python terminal and run the following code to find where Python searches for installed packages:
-
-```python
-import sys
-print('\n'.join(sys.path))
-```
-
-Another possibility is to run our `setup.py` script:
+To install, simply run `setup.py` throughout `pip`:
 ```bash
-$ python setup.py install
+$ pip install .
 ```
+
 ### Using Anaconda/Miniconda
 
 You should create a new environment:
