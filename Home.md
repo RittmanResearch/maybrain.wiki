@@ -32,7 +32,7 @@ Software versions higher than those given may also work. If you are not familiar
 ## Installation
 
 ### General process
-To install, simply run `setup.py` throughout `pip`:
+To install, simply run `setup.py` through `pip`:
 ```bash
 $ pip install .
 ```
