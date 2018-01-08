@@ -56,9 +56,9 @@ After this, you will be able to install networkx, nibabel and matplotlib:
 
 Note that nibabel is not officially available in Anaconda, so it is necessary another channel/source (`conda-forge`)
 
-After all these steps, and still with `maybrain3.5` activated, you can install maybrain:
+After all these steps, and still with `maybrain3.5` activated, you can install maybrain through `pip` using the `setup.py` provided:
 ```bash
-(maybrain3.5) $ python setup.py install
+(maybrain3.5) $ pip install .
 ```
 
 Mayavi has compatibility and installation issues. Thus, the maybrain's module which deals with Mayavvi is not imported automatically. In the specific case of Anaconda, if you want to install mayavi you have to downgrade pyqt. However, that will mean that matplotlib 2.1 also needs to be downgraded to 1.5. If you find a better solution than this, please let us know.
