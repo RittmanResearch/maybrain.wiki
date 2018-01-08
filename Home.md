@@ -49,8 +49,8 @@ $ source activate maybrain3.5
 After this, you will be able to install networkx, nibabel and matplotlib:
 
 ```bash
-(maybrain3.5) $ conda install networkx=1.11
-(maybrain3.5) $ conda install -c conda-forge nibabel=2.1.0
+(maybrain3.5) $ conda install networkx=2
+(maybrain3.5) $ conda install -c conda-forge nibabel=2.1
 (maybrain3.5) $ conda install matplotlib=2.1
 ```
 
