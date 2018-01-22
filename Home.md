@@ -25,6 +25,7 @@ The following is required for plotting functions:
 The following provides some extra functionality for input of certain data types:
 * [NiBabel](http://nipy.org/nibabel/) 2.1.0
 * [Mayavi](http://docs.enthought.com/mayavi/mayavi/) 4.5.0
+* [bctpy](https://github.com/aestrivex/bctpy) 0.5.0
 
 Software versions higher than those given may also work. If you are not familiar with Python, or you don't want to manually install and deal with each package separately, it is recommended that you install a pre-packaged version that will include most of the above, for example [Anaconda](https://www.anaconda.com). Installation for each package can be found on the individual websites, but if you want to use [Anaconda](https://www.anaconda.com) you will find instructions in the next section.
 
@@ -60,6 +61,14 @@ After all these steps, and still with `maybrain3.5` activated, you can install m
 ```bash
 (maybrain3.5) $ pip install .
 ```
+
+Installation of bctpy is also easy, by just cloning from the official repository:
+```bash
+(maybrain3.5) $ git clone https://github.com/aestrivex/bctpy.git
+(maybrain3.5) $ cd bctpy
+(maybrain3.5) $ pip install .
+```
+
 
 Mayavi has compatibility and installation issues. Thus, the maybrain's module which deals with Mayavvi is not imported automatically. In the specific case of Anaconda, if you want to install mayavi you have to downgrade pyqt. However, that will mean that matplotlib 2.1 also needs to be downgraded to 1.5. If you find a better solution than this, please let us know.
 
