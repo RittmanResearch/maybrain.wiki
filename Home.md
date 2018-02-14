@@ -21,6 +21,7 @@ To run Maybrain you will need a Python 3.5 installtion and several other package
 
 The following is required for plotting functions:
 * [Matplotlib](http://matplotlib.org/) 2.1
+* [Nilearn](https://nilearn.github.io/) 0.4
 
 The following provides some extra functionality for input of certain data types:
 * [NiBabel](http://nipy.org/nibabel/) 2.1.0
@@ -47,15 +48,16 @@ $ conda create --name maybrain3.5 python=3.5
 $ source activate maybrain3.5
 ```
 
-After this, you will be able to install networkx, nibabel and matplotlib:
+After this, you will be able to install networkx, nibabel, matplotlib and nilearn:
 
 ```bash
 (maybrain3.5) $ conda install networkx=2
 (maybrain3.5) $ conda install -c conda-forge nibabel=2.1
 (maybrain3.5) $ conda install matplotlib=2.1
+(maybrain3.5) $ conda install -c conda-forge nilearn=0.4
 ```
 
-Note that nibabel is not officially available in Anaconda, so it is necessary another channel/source (`conda-forge`)
+Note that nibabel and nilearn are not officially available in Anaconda, so it is necessary another channel/source (`conda-forge`)
 
 After all these steps, and still with `maybrain3.5` activated, you can install maybrain through `pip` using the `setup.py` provided:
 ```bash
