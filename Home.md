@@ -16,12 +16,12 @@ Maybrain is a Python package for analysing and visualising brain connectome and 
 
 To run Maybrain you will need a Python 3.5 installtion and several other packages on which parts of the code depend. The following are required for analysis:
 
-* [Numpy](http://www.numpy.org/) 1.13
-* [NetworkX](http://networkx.github.io/) 2.0
+* [Numpy](http://www.numpy.org/) 1.13 or higher
+* [NetworkX](http://networkx.github.io/) 2.0 or higher
 
 The following is required for plotting functions:
-* [Matplotlib](http://matplotlib.org/) 2.1
-* [Nilearn](https://nilearn.github.io/) 0.4
+* [Matplotlib](http://matplotlib.org/) 2.1 or higher
+* [Nilearn](https://nilearn.github.io/) 0.5
 
 The following provides some extra functionality for input of certain data types:
 * [NiBabel](http://nipy.org/nibabel/) 2.1
