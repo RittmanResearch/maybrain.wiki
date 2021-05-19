@@ -75,8 +75,8 @@ Installation of bctpy is also easy, by just cloning from the official repository
 Mayavi has compatibility and installation issues. Thus, the maybrain's module which deals with Mayavvi is not imported automatically. In the specific case of Anaconda, if you want to install mayavi you have to downgrade pyqt. However, that will mean that matplotlib 2.1 also needs to be downgraded to 1.5. If you find a better solution than this, please let us know.
 
 ```bash
-(maybrain) $ conda install -c menpo mayavi=4.5.0
-(maybrain) $ conda install pyqt=4
+(maybrain) $ conda install -c menpo mayavi
+(maybrain) $ conda install pyqt
 ```
 
 # Documentation
