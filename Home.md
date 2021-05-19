@@ -14,21 +14,21 @@ Maybrain is a Python package for analysing and visualising brain connectome and 
 
 ## Dependencies
 
-To run Maybrain you will need a Python 3.5 installtion and several other packages on which parts of the code depend. The following are required for analysis:
+To run Maybrain you will need a Python 3.6 installation or higher, and several other packages on which parts of the code depend. The following are required for analysis:
 
-* [Numpy](http://www.numpy.org/) 1.13 or higher
-* [NetworkX](http://networkx.github.io/) 2.0 or higher
+* [Numpy](http://www.numpy.org/)
+* [NetworkX](http://networkx.github.io/)
 
 The following is required for plotting functions:
-* [Matplotlib](http://matplotlib.org/) 2.1 or higher
-* [Nilearn](https://nilearn.github.io/) 0.5
+* [Matplotlib](http://matplotlib.org/)
+* [Nilearn](https://nilearn.github.io/)
 
 The following provides some extra functionality for input of certain data types:
-* [NiBabel](http://nipy.org/nibabel/) 2.1
-* [Mayavi](http://docs.enthought.com/mayavi/mayavi/) 4.5.0
-* [bctpy](https://github.com/aestrivex/bctpy) 0.5.0
+* [NiBabel](http://nipy.org/nibabel/)
+* [Mayavi](http://docs.enthought.com/mayavi/mayavi/)
+* [bctpy](https://github.com/aestrivex/bctpy)
 
-Software versions higher than those given may also work. If you are not familiar with Python, or you don't want to manually install and deal with each package separately, it is recommended that you install a pre-packaged version that will include most of the above, for example [Anaconda](https://www.anaconda.com). Installation for each package can be found on the individual websites, but if you want to use [Anaconda](https://www.anaconda.com) you will find instructions in the next section.
+If you are not familiar with Python, or you don't want to manually install and deal with each package separately, it is recommended that you install a pre-packaged version that will include most of the above, for example [Anaconda](https://www.anaconda.com). Installation for each package can be found on the individual websites, but if you want to use [Anaconda](https://www.anaconda.com) you will find instructions in the next section.
 
 
 ## Installation
@@ -44,39 +44,39 @@ $ pip install .
 You should create a new environment:
 
 ```bash
-$ conda create --name maybrain3.5 python=3.5
-$ source activate maybrain3.5
+$ conda create --name maybrain python
+$ source activate maybrain
 ```
 
 After this, you will be able to install networkx, nibabel, matplotlib and nilearn:
 
 ```bash
-(maybrain3.5) $ conda install networkx=2
-(maybrain3.5) $ conda install -c conda-forge nibabel=2.1
-(maybrain3.5) $ conda install matplotlib=2.1
-(maybrain3.5) $ conda install -c conda-forge nilearn=0.4
+(maybrain) $ conda install networkx
+(maybrain) $ conda install -c conda-forge nibabel
+(maybrain) $ conda install matplotlib
+(maybrain) $ conda install -c conda-forge nilearn
 ```
 
 Note that nibabel and nilearn are not officially available in Anaconda, so it is necessary another channel/source (`conda-forge`)
 
-After all these steps, and still with `maybrain3.5` activated, you can install maybrain through `pip` using the `setup.py` provided:
+After all these steps, and still with `maybrain` activated, you can install maybrain through `pip` using the `setup.py` provided:
 ```bash
-(maybrain3.5) $ pip install .
+(maybrain) $ pip install .
 ```
 
 Installation of bctpy is also easy, by just cloning from the official repository:
 ```bash
-(maybrain3.5) $ git clone https://github.com/aestrivex/bctpy.git
-(maybrain3.5) $ cd bctpy
-(maybrain3.5) $ pip install .
+(maybrain) $ git clone https://github.com/aestrivex/bctpy.git
+(maybrain) $ cd bctpy
+(maybrain) $ pip install .
 ```
 
 
 Mayavi has compatibility and installation issues. Thus, the maybrain's module which deals with Mayavvi is not imported automatically. In the specific case of Anaconda, if you want to install mayavi you have to downgrade pyqt. However, that will mean that matplotlib 2.1 also needs to be downgraded to 1.5. If you find a better solution than this, please let us know.
 
 ```bash
-(maybrain3.5) $ conda install -c menpo mayavi=4.5.0
-(maybrain3.5) $ conda install pyqt=4
+(maybrain) $ conda install -c menpo mayavi=4.5.0
+(maybrain) $ conda install pyqt=4
 ```
 
 # Documentation
